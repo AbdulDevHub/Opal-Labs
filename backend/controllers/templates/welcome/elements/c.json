@@ -1,0 +1,14 @@
+{
+	"id": 0,
+	"user_id": 0,
+	"page_id": 0,
+	"element_uuid": "0",
+	"type": "Code Block",
+	"content": {
+		"text": "const YourNameHere = \"What an awesome site!\""
+	},
+	"etc": {
+		"text": "theme: tomorrow_night_blue; language: javascript"
+	},
+	"size": null
+}

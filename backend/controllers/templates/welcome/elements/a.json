@@ -1,0 +1,14 @@
+{
+	"id": 0,
+	"user_id": 0,
+	"page_id": 0,
+	"element_uuid": "0",
+	"type": "Callout",
+	"content": {
+		"text": "Welcome to Opal Labs, the ultimate note taking experience!"
+	},
+	"etc": {
+		"text": "💡"
+	},
+	"size": null
+}
