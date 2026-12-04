@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🚀 Opal Labs: A Notion-Style Note-Taking App (Frontend)
+# 🚀 Opal Labs: A Notion-Style Note-Taking App
 
-A Notion-like notes and productivity app built with **Next.js, TypeScript and Material UI**: rich text, nested pages, web embeds, one-click publishing, Google sign-in, and a **guest mode that needs no account**.
+A Notion-like notes and productivity app built with **Next.js, TypeScript and Material UI** on a **Go and PostgreSQL** API: rich text, nested pages, web embeds, one-click publishing, Google sign-in, and a **guest mode that needs no account**.
 
 <a href="https://opal-labs.vercel.app/" target="_blank" rel="noreferrer">
   <img src="public/images/Screenshot.png" alt="Opal Labs Notion-style note-taking app dashboard" width="85%" />
@@ -11,12 +11,13 @@ A Notion-like notes and productivity app built with **Next.js, TypeScript and Ma
 <br />
 
 [🌐 Live Demo](https://opal-labs.vercel.app/) (click **Demo**) •
-[🛠 Backend Repo](https://github.com/AbdulDevHub/Opal-Labs-Backend)
+[🛠 Backend](backend/README.md)
 
 <br />
 
-[![CI](https://github.com/AbdulDevHub/Opal-Labs-Frontend/actions/workflows/ci.yml/badge.svg)](https://github.com/AbdulDevHub/Opal-Labs-Frontend/actions/workflows/ci.yml)
-[![Playwright Tests](https://github.com/AbdulDevHub/Opal-Labs-Frontend/actions/workflows/playwright.yml/badge.svg)](https://github.com/AbdulDevHub/Opal-Labs-Frontend/actions/workflows/playwright.yml)
+[![CI](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/ci.yml/badge.svg)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/ci.yml)
+[![Backend](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/backend.yml/badge.svg)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/backend.yml)
+[![Playwright Tests](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/playwright.yml/badge.svg)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/playwright.yml)
 ![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
@@ -32,8 +33,7 @@ A Notion-like notes and productivity app built with **Next.js, TypeScript and Ma
 
 This is a **public copy of a private repository** where I am collaborating with a **team of 7 developers** to build a Notion-like productivity application.
 
-This repository contains the **frontend** portion of the project.  
-For the backend implementation, visit 👉 **[Opal Labs Backend](https://github.com/AbdulDevHub/Opal-Labs-Backend)**
+The **website** lives at the top level of this repository and the **Go API** lives in [`backend/`](backend/README.md), which has its own setup guide.
 
 ### 🧭 Project Overview
 
@@ -43,7 +43,7 @@ Markdown shortcuts like `#` or `-` work as you type, blocks can be dragged aroun
 Pages get emoji icons and covers, there are starter templates, a `Ctrl+K` search, light and dark themes, and any page can
 be published as a read-only link.
 
-This repo is the website. It talks to a separate Go server that stores pages in Postgres; users sign in with Google and
+The website talks to the Go server in `backend/`, which stores pages in Postgres; users sign in with Google and
 the server hands back a signed token that proves who they are on every request. Visitors can also press **Demo** to use
 the whole app without an account: pages are then saved in the browser instead of the server. The homepage itself is a
 live piece: an animated opal drawn with a WebGL shader and a playable copy of the real editor.

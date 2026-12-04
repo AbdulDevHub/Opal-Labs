@@ -5,7 +5,7 @@ import { WELCOME_ELEMENTS, WELCOME_PAGE_NAME } from './welcomeTemplate'
 
 /**
  * Browser-only storage for guest mode. Mirrors the backend's behaviour
- * (see Opal-Labs-Backend/controllers/page.go) but keeps everything in localStorage.
+ * (see backend/controllers/page.go) but keeps everything in localStorage.
  */
 
 const STORAGE_KEY = 'opal-guest-v1'

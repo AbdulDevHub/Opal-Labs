@@ -2,7 +2,7 @@
 
 Where the Opal Labs API stands and what's next, so a new session can pick up without rediscovery.
 Update "Current state" and "Next steps" and add a dated session-log entry after each work session.
-Collapse old log entries into "Earlier history" once they stop mattering. Frontend state lives in the frontend repo's tracker.
+Collapse old log entries into "Earlier history" once they stop mattering. Frontend state lives in `../context/PROGRESS_TRACKER.md`.
 
 ## Current state
 - Deployed on Render from `main`, Postgres on Neon; CI green (build, vet, API tests against a throwaway Postgres).
@@ -13,12 +13,15 @@ Collapse old log entries into "Earlier history" once they stop mattering. Fronte
 - Nothing.
 
 ## Next steps
-1. Upload `.github/og-image.png` as the repo's social preview (GitHub Settings → General → Social preview; no API for it).
+1. Point the Render service at the `Opal-Labs` repo with Root Directory `backend`, then delete the old `Opal-Labs-Backend` repo.
 2. Verify on production with a signed-in user that page icons/covers persist after reload.
 3. Optional: invalidate issued JWTs on logout (e.g. a token version per user); today they last 30 days.
 4. Optional: a `POST /page-duplicate` so the frontend doesn't need create + update round trips.
 
 ## Session log
+### 2026-12-04
+- Moved into the `Opal-Labs` repo as `backend/` (git subtree, full history).
+
 ### 2026-11-04 (late night)
 - Agent context moved into this repo (`AGENTS.md`, `CLAUDE.md`, `context/`) from the old shared workspace folder. Added `.github/og-image.png` (1280×640) and used it as the README cover.
 - Welcome page's last line now says pages save automatically (the frontend autosaves).

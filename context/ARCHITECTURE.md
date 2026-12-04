@@ -7,7 +7,7 @@ Update when a flow or a key file changes; keep to facts that aren't obvious from
 ## Services
 
 - **This app** → Vercel. Env: `NEXT_PUBLIC_BACKEND_URL`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `SECRET` (next-auth, must match the API's `SECRET`), `NEXTAUTH_URL`.
-- **API** (`Opal-Labs-Backend` repo) → Render free tier, sleeps when idle (~50 s cold start). The homepage pings `GET /health` on load to start waking it.
+- **API** (`backend/`) → Render free tier, sleeps when idle (~50 s cold start). The homepage pings `GET /health` on load to start waking it.
 - **DB**: Neon Postgres, owned by the API. Tables `users`, `pages`, `elements`.
 
 ## Auth flow

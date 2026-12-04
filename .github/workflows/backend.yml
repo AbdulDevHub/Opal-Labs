@@ -1,17 +1,26 @@
-name: Go
+name: Backend
 
 on:
   push:
     branches:
       - main
+    paths:
+      - 'backend/**'
+      - '.github/workflows/backend.yml'
   pull_request:
     branches:
       - main
+    paths:
+      - 'backend/**'
+      - '.github/workflows/backend.yml'
 
 jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: backend
 
     # Throwaway database for the API tests
     services:
@@ -44,6 +53,7 @@ jobs:
         uses: actions/setup-go@v5
         with:
           go-version: 1.21.6
+          cache-dependency-path: backend/go.sum
 
       - name: Build
         run: go build ./...

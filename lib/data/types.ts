@@ -1,6 +1,6 @@
 /**
  * Shapes shared by the backend API and the browser-only guest store.
- * They mirror the Go backend's JSON (see Opal-Labs-Backend/api).
+ * They mirror the Go backend's JSON (see backend/api).
  */
 
 /** An element as stored by the backend: text lives under `content.text` and `etc.text` */

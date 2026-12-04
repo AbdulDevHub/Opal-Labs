@@ -1,7 +1,7 @@
 # AGENTS.md
 
-Context for AI coding agents working on the Opal Labs **frontend** (the Go API lives in the separate
-`Opal-Labs-Backend` repo). Read this first, then `context/` for depth.
+Context for AI coding agents working on Opal Labs. The Next.js website is at the repo root; the Go API is in `backend/`,
+with its own `AGENTS.md` and `context/` (read those for API work). Read this first, then `context/` for depth.
 After any meaningful change to this project, update this file, `context/PROGRESS_TRACKER.md`, and the
 "Project Overview" section of `README.md` to reflect the current state — do this proactively, without being asked.
 
@@ -30,7 +30,8 @@ next-auth 4 (Google), Storybook 7, Playwright 1.64 (CI on ubuntu-latest).
 - Block types are stored in a `varchar(20)` column: never rename existing type strings. Styling strings are parsed only by `lib/blocks/styling.ts`. See `context/ARCHITECTURE.md`.
 - MUI imports must be path imports (`@mui/material/Box`); the package root is a lint error. App colours come from `styles/theme.ts`; the homepage uses its own CSS module tokens (`context/UI_TOKENS.md`).
 - A Prettier hook may rewrite whole files on edit; imports must satisfy `simple-import-sort` (`npx eslint --fix <file>`).
-- Commits use gitmoji + conventional type; pushing straight to `main` is fine (Vercel deploys on push).
+- Commits use gitmoji + conventional type; pushing straight to `main` is fine (Vercel deploys the root, Render deploys `backend/`).
+- `backend/` came in as a git subtree with its full history; its CI is `.github/workflows/backend.yml`.
 
 ## Boundaries
 

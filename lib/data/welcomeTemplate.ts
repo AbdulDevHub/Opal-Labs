@@ -2,7 +2,7 @@ import type { StoredElement } from './types'
 
 /**
  * Welcome page seeded for guests.
- * Copied from Opal-Labs-Backend/controllers/templates/welcome so both modes start the same way.
+ * Copied from backend/controllers/templates/welcome so both modes start the same way.
  */
 export const WELCOME_PAGE_NAME = 'Welcome!'
 

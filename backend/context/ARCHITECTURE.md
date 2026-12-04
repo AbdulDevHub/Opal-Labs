@@ -33,5 +33,5 @@ keep to facts that aren't obvious from a single file.
 ## Caching (`api/caching`, `initializers/caching.go`)
 - Optional Redis cache of `page-get` responses keyed by path; invalidated on page update/delete (and the parent page). Without `REDIS_ADDR` every helper is a no-op.
 
-## CI (`.github/workflows/ci.yml`)
+## CI (`../.github/workflows/backend.yml`)
 - Go build + vet, then a Postgres service container, the server started with `APP_ENV=development` and health-checked, and `go test -v ./tests/...` against `DOMAIN=http://localhost:8000`.

@@ -1,7 +1,7 @@
 # AGENTS.md
 
 Context for AI coding agents working on the Opal Labs **backend**: the Go REST API behind the notes app
-(the Next.js frontend is the separate `Opal-Labs-Frontend` repo). Read this first, then `context/` for depth.
+(the Next.js frontend is at the root of this repo). Paths and commands here are relative to `backend/`. Read this first, then `context/` for depth.
 After any meaningful change to this project, update this file, `context/PROGRESS_TRACKER.md`, and the
 "Project Overview" section of `README.md` to reflect the current state — do this proactively, without being asked.
 
@@ -15,7 +15,7 @@ Go 1.21, Gin, GORM + Postgres (`pgtype.JSONB` columns), golang-jwt v4, Google OA
 ## Commands
 - Run: `go run .` (reads `.env` if present; listens on `PORT`, 8000 locally) · Hot reload: CompileDaemon (see README)
 - Build/vet: `go build ./... && go vet ./...`
-- Tests: `go test ./tests/...` against a **running** server with `APP_ENV=development` and `DOMAIN` set (CI starts Postgres + the server, see `.github/workflows/ci.yml`).
+- Tests: `go test ./tests/...` against a **running** server with `APP_ENV=development` and `DOMAIN` set (CI starts Postgres + the server, see `../.github/workflows/backend.yml`).
 - Verify: go build ./... && go vet ./...
 - Go may not be on PATH on the dev machine; install it or use a portable toolchain.
 
@@ -26,7 +26,7 @@ Go 1.21, Gin, GORM + Postgres (`pgtype.JSONB` columns), golang-jwt v4, Google OA
 - Element `type` is `varchar(20)`; the frontend owns type names and styling strings (`content.text`, `etc.text`). Don't validate or rename them here.
 - Page-update semantics: missing fields are left unchanged (`page_name: ""`, `null`/missing `etc`); `elements` present = full replacement list in order. Toggling `public_page` resets view counts.
 - New-user welcome page comes from `controllers/templates/welcome/*.json`; the frontend's guest copy (`lib/data/welcomeTemplate.ts`) must match.
-- Commits use gitmoji + conventional type; pushing straight to `main` is fine (Render deploys on push).
+- Commits use gitmoji + conventional type; pushing straight to `main` is fine (Render deploys on push, Root Directory `backend`).
 
 ## Boundaries
 - `.env*` files are permission-blocked: don't read/write them; document env vars in `README.md`.

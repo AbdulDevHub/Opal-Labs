@@ -9,11 +9,11 @@ The **Go + Gin + PostgreSQL** REST API behind [Opal Labs](https://opal-labs.verc
 <br />
 
 [🌐 Live Demo](https://opal-labs.vercel.app/) •
-[🖥 Frontend Repository](https://github.com/AbdulDevHub/Opal-Labs-Frontend)
+[🖥 Website](../README.md)
 
 <br />
 
-[![Go CI](https://github.com/AbdulDevHub/Opal-Labs-Backend/actions/workflows/ci.yml/badge.svg)](https://github.com/AbdulDevHub/Opal-Labs-Backend/actions/workflows/ci.yml)
+[![Backend](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/backend.yml/badge.svg)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/backend.yml)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
@@ -28,8 +28,7 @@ The **Go + Gin + PostgreSQL** REST API behind [Opal Labs](https://opal-labs.verc
 
 This is a **public copy of a private repository** where I collaborated with a **team of 7 developers** to build a Notion-like productivity platform.
 
-This repository contains the **backend** services for the application.  
-For the frontend implementation, visit 👉 **[Opal Labs Frontend](https://github.com/AbdulDevHub/Opal-Labs-Frontend)**
+This folder contains the **backend** services for the application. The website is at the [top level of the repository](../README.md).
 
 ### 🧭 Project Overview
 
@@ -58,9 +57,11 @@ database.
 
 ## 🛠 Setup
 
+Run every command below from the `backend/` folder. On Render, set the service's **Root Directory** to `backend`.
+
 ### 🔐 Environment Variables
 
-Create a `.env` file in the project root (a missing `.env` is fine in production, where the host injects the variables):
+Create a `.env` file in this `backend/` folder (a missing `.env` is fine in production, where the host injects the variables):
 
 ```bash
 # "development" = localhost URLs + test token allowed. Leave unset in production.
