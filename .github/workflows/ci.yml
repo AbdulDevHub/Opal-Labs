@@ -4,12 +4,21 @@ on:
   push:
     branches:
       - main
+    paths:
+      - 'frontend/**'
+      - '.github/workflows/ci.yml'
   pull_request:
+    paths:
+      - 'frontend/**'
+      - '.github/workflows/ci.yml'
 
 jobs:
   test:
     name: Linting and Check-types
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
     steps:
       - name: Setup Node.js
         uses: actions/setup-node@v4

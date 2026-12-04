@@ -28,7 +28,7 @@ The **Go + Gin + PostgreSQL** REST API behind [Opal Labs](https://opal-labs.verc
 
 This is a **public copy of a private repository** where I collaborated with a **team of 7 developers** to build a Notion-like productivity platform.
 
-This folder contains the **backend** services for the application. The website is at the [top level of the repository](../README.md).
+This folder contains the **backend** services for the application. The website is in [`frontend/`](../README.md).
 
 ### 🧭 Project Overview
 

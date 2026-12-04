@@ -1,7 +1,7 @@
 # AGENTS.md
 
 Context for AI coding agents working on the Opal Labs **backend**: the Go REST API behind the notes app
-(the Next.js frontend is at the root of this repo). Paths and commands here are relative to `backend/`. Read this first, then `context/` for depth.
+(the Next.js website is in `../frontend`). Paths and commands here are relative to `backend/`. Read this first, then `context/` for depth.
 After any meaningful change to this project, update this file, `context/PROGRESS_TRACKER.md`, and the
 "Project Overview" section of `README.md` to reflect the current state — do this proactively, without being asked.
 

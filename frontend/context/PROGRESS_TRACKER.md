@@ -2,7 +2,7 @@
 
 Where the Opal Labs frontend stands and what's next, so a new session can pick up without rediscovery.
 Update "Current state" and "Next steps" and add a dated session-log entry after each work session.
-Collapse old log entries into "Earlier history" once they stop mattering. Backend state lives in `backend/context/PROGRESS_TRACKER.md`.
+Collapse old log entries into "Earlier history" once they stop mattering. Backend state lives in `../backend/context/PROGRESS_TRACKER.md`.
 
 ## Current state
 
@@ -29,6 +29,7 @@ Collapse old log entries into "Earlier history" once they stop mattering. Backen
 
 ### 2026-12-04: backend merged into this repo
 
+- Website moved from the repo root into `frontend/` (Vercel Root Directory `frontend`).
 - `Opal-Labs-Backend` added as a git subtree in `backend/` (full history), repo renamed to `Opal-Labs`, backend issues transferred, backend CI moved to `.github/workflows/backend.yml`.
 
 ### 2026-11-05: 404 page, test coverage, cleanup

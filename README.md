@@ -5,7 +5,7 @@
 A Notion-like notes and productivity app built with **Next.js, TypeScript and Material UI** on a **Go and PostgreSQL** API: rich text, nested pages, web embeds, one-click publishing, Google sign-in, and a **guest mode that needs no account**.
 
 <a href="https://opal-labs.vercel.app/" target="_blank" rel="noreferrer">
-  <img src="public/images/Screenshot.png" alt="Opal Labs Notion-style note-taking app dashboard" width="85%" />
+  <img src="frontend/public/images/Screenshot.png" alt="Opal Labs Notion-style note-taking app dashboard" width="85%" />
 </a>
 
 <br />
@@ -33,7 +33,7 @@ A Notion-like notes and productivity app built with **Next.js, TypeScript and Ma
 
 This is a **public copy of a private repository** where I am collaborating with a **team of 7 developers** to build a Notion-like productivity application.
 
-The **website** lives at the top level of this repository and the **Go API** lives in [`backend/`](backend/README.md), which has its own setup guide.
+The **website** lives in `frontend/` and the **Go API** lives in [`backend/`](backend/README.md), which has its own setup guide.
 
 ### 🧭 Project Overview
 
@@ -77,6 +77,8 @@ live piece: an animated opal drawn with a WebGL shader and a playable copy of th
 ---
 
 ## 🛠 Setup
+
+Run the website commands below from the `frontend/` folder:
 
 ```bash
 yarn install
