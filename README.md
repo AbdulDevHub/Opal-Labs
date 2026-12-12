@@ -1,12 +1,12 @@
 # 💎 Opal Labs: A Notion-Style Note-Taking App
 
-[<img src="frontend/public/images/Screenshot.png" alt="Opal Labs Notion-style note-taking app dashboard" width="100%">](https://opal-labs.vercel.app/)
+[<img src=".github/readme-header.webp" alt="Opal Labs Notion-style note-taking app dashboard" width="100%">](https://opal-labs.vercel.app/)
 
-[![Live Demo](https://img.shields.io/badge/live-demo-54d6b2?style=for-the-badge)](https://opal-labs.vercel.app/)
-[![Website](https://img.shields.io/github/actions/workflow/status/AbdulDevHub/Opal-Labs/ci.yml?style=for-the-badge&label=Website)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/ci.yml)
-[![Backend](https://img.shields.io/github/actions/workflow/status/AbdulDevHub/Opal-Labs/backend.yml?style=for-the-badge&label=Backend)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/backend.yml)
-[![Playwright](https://img.shields.io/github/actions/workflow/status/AbdulDevHub/Opal-Labs/playwright.yml?style=for-the-badge&label=Playwright)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/playwright.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/live-demo.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=ri:LuGlobe"><img src="https://shieldcn.dev/badge/live-demo.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=ri:LuGlobe" alt="Live Demo"></picture>](https://opal-labs.vercel.app/)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/AbdulDevHub/Opal-Labs/ci.svg?workflow=ci.yml&amp;label=website&amp;variant=secondary&amp;split=true&amp;mode=dark&amp;logo=githubactions"><img src="https://shieldcn.dev/github/AbdulDevHub/Opal-Labs/ci.svg?workflow=ci.yml&amp;label=website&amp;variant=secondary&amp;split=true&amp;mode=light&amp;logo=githubactions" alt="Website"></picture>](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/ci.yml)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/AbdulDevHub/Opal-Labs/ci.svg?workflow=backend.yml&amp;label=backend&amp;variant=secondary&amp;split=true&amp;mode=dark&amp;logo=githubactions"><img src="https://shieldcn.dev/github/AbdulDevHub/Opal-Labs/ci.svg?workflow=backend.yml&amp;label=backend&amp;variant=secondary&amp;split=true&amp;mode=light&amp;logo=githubactions" alt="Backend"></picture>](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/backend.yml)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/AbdulDevHub/Opal-Labs/ci.svg?workflow=playwright.yml&amp;label=e2e&amp;variant=secondary&amp;split=true&amp;mode=dark&amp;logo=githubactions"><img src="https://shieldcn.dev/github/AbdulDevHub/Opal-Labs/ci.svg?workflow=playwright.yml&amp;label=e2e&amp;variant=secondary&amp;split=true&amp;mode=light&amp;logo=githubactions" alt="Playwright"></picture>](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/playwright.yml)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/license-MIT.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=ri:LuScale"><img src="https://shieldcn.dev/badge/license-MIT.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=ri:LuScale" alt="License: MIT"></picture>](LICENSE)
 
 ---
 
