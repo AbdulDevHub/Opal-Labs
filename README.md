@@ -1,8 +1,6 @@
 # 💎 Opal Labs: A Notion-Style Note-Taking App
 
-<a href="https://opal-labs.vercel.app/">
-  <img src="frontend/public/images/Screenshot.png" alt="Opal Labs Notion-style note-taking app dashboard" width="100%">
-</a>
+[<img src="frontend/public/images/Screenshot.png" alt="Opal Labs Notion-style note-taking app dashboard" width="100%">](https://opal-labs.vercel.app/)
 
 [![Live Demo](https://img.shields.io/badge/live-demo-54d6b2?style=for-the-badge)](https://opal-labs.vercel.app/)
 [![Website](https://img.shields.io/github/actions/workflow/status/AbdulDevHub/Opal-Labs/ci.yml?style=for-the-badge&label=Website)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/ci.yml)
