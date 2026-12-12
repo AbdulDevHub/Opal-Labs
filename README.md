@@ -1,41 +1,18 @@
-<div align="center">
+# 💎 Opal Labs: A Notion-Style Note-Taking App
 
-# 🚀 Opal Labs: A Notion-Style Note-Taking App
-
-A Notion-like notes and productivity app built with **Next.js, TypeScript and Material UI** on a **Go and PostgreSQL** API: rich text, nested pages, web embeds, one-click publishing, Google sign-in, and a **guest mode that needs no account**.
-
-<a href="https://opal-labs.vercel.app/" target="_blank" rel="noreferrer">
-  <img src="frontend/public/images/Screenshot.png" alt="Opal Labs Notion-style note-taking app dashboard" width="85%" />
+<a href="https://opal-labs.vercel.app/">
+  <img src="frontend/public/images/Screenshot.png" alt="Opal Labs Notion-style note-taking app dashboard" width="100%">
 </a>
 
-<br />
-
-[🌐 Live Demo](https://opal-labs.vercel.app/) (click **Demo**) •
-[🛠 Backend](backend/README.md)
-
-<br />
-
-[![CI](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/ci.yml/badge.svg)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/ci.yml)
-[![Backend](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/backend.yml/badge.svg)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/backend.yml)
-[![Playwright Tests](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/playwright.yml/badge.svg)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/playwright.yml)
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-45ba4b?logo=playwright&logoColor=white)
-![MIT License](https://img.shields.io/badge/License-MIT-green)
-
-</div>
+[![Live Demo](https://img.shields.io/badge/live-demo-54d6b2?style=for-the-badge)](https://opal-labs.vercel.app/)
+[![Website](https://img.shields.io/github/actions/workflow/status/AbdulDevHub/Opal-Labs/ci.yml?style=for-the-badge&label=Website)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/ci.yml)
+[![Backend](https://img.shields.io/github/actions/workflow/status/AbdulDevHub/Opal-Labs/backend.yml?style=for-the-badge&label=Backend)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/backend.yml)
+[![Playwright](https://img.shields.io/github/actions/workflow/status/AbdulDevHub/Opal-Labs/playwright.yml?style=for-the-badge&label=Playwright)](https://github.com/AbdulDevHub/Opal-Labs/actions/workflows/playwright.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
 ---
 
-## ✨ Introduction
-
-This is a **public copy of a private repository** where I am collaborating with a **team of 7 developers** to build a Notion-like productivity application.
-
-The **website** lives in `frontend/` and the **Go API** lives in [`backend/`](backend/README.md), which has its own setup guide.
-
-### 🧭 Project Overview
+## 🧭 Project Overview
 
 Opal Labs is a Notion-style notes app. You create pages and fill them with blocks: headings, lists, to-dos, quotes,
 callouts, code, images, embedded videos or websites, sub-pages and a views chart. Typing `/` opens a menu of blocks,
@@ -48,7 +25,13 @@ the server hands back a signed token that proves who they are on every request. 
 the whole app without an account: pages are then saved in the browser instead of the server. The homepage itself is a
 live piece: an animated opal drawn with a WebGL shader and a playable copy of the real editor.
 
-### 🌟 Features
+To try it, open the [live demo](https://opal-labs.vercel.app/) and click **Demo**.
+
+This is a **public copy of a private repository** where I am collaborating with a **team of 7 developers** to build a Notion-like productivity application.
+
+---
+
+## ✨ Features
 
 - **Block editor:** type `/` for a command menu (headings, lists, to-dos, quotes, callouts, dividers, code, images, web embeds, sub-pages, a views chart), or use Markdown shortcuts (`#`, `-`, `1.`, `[]`, `>`, `---`, ` ``` `)
 - **Keyboard first:** Enter splits a block, Backspace merges, arrows move between blocks, `Ctrl/⌘+K` opens a search and command palette, `Ctrl/⌘+/` lists every shortcut
@@ -62,82 +45,33 @@ live piece: an animated opal drawn with a WebGL shader and a playable copy of th
 - **Guest mode:** try everything without signing in; pages are saved in the browser
 - **A 404 page with personality:** the living opal stands in for the zero
 
-### 🧱 Tech Stack
-
-- **Framework:** Next.js (Pages Router), React, Material UI, dnd-kit
-- **Language:** TypeScript
-- **Auth:** Google OAuth 2.0 via NextAuth, plus a browser-only guest mode
-- **Database:** PostgreSQL (Neon)
-- **Caching:** Redis (optional)
-- **Testing:** Playwright end-to-end tests, Storybook
-- **Backend Language:** Go
-- **Hosting:** Vercel (frontend), Render (backend)
-- **Methodology:** Agile
-
 ---
 
-## 🛠 Setup
+## 🚀 Development
 
-Run the website commands below from the `frontend/` folder:
+The steps below are for the website. The Go API has its own setup guide in [`backend/`](backend/README.md).
 
-```bash
-yarn install
-```
+### Setup
 
-1. Install all required workspace `@recommended` extensions
-2. Add the required `.env` values from the team drive
+1. Go to the `frontend/` folder and run `yarn install`.
+2. Install the workspace's recommended VS Code extensions.
+3. Copy `.env.example` to `.env.local` and fill in the values. Team members can find them in the team drive.
+4. Start the development server with `yarn dev` and open [http://localhost:3000](http://localhost:3000).
 
----
+For Google sign-in, follow the [Google OAuth 2.0 Setup Guide](https://drive.google.com/drive/folders/1PWzpsJGXIDA_RnRRoEcJe_U5yvGC6s_U?usp=sharing).
 
-## 🚀 Getting Started
+### Commands
 
-Start the development server:
+| Command | What It Does |
+|---|---|
+| `yarn dev` | Start the development server |
+| `yarn lint` | Run the linter |
+| `yarn check-types` | Check the TypeScript types |
+| `yarn storybook` | Open Storybook on port 6006 |
 
-```bash
-yarn dev
-```
+Linting and type checks also run before every push (via `husky`) and in GitHub Actions.
 
-Then open:
-
-👉 **[http://localhost:3000](http://localhost:3000)**
-
----
-
-## 🔐 Google OAuth 2.0
-
-Follow the instructions in the shared document:
-
-👉 [Google OAuth 2.0 Setup Guide](https://drive.google.com/drive/folders/1PWzpsJGXIDA_RnRRoEcJe_U5yvGC6s_U?usp=sharing)
-
----
-
-## 📘 Storybook
-
-Run Storybook on port **6000**:
-
-```bash
-yarn storybook
-```
-
----
-
-## 🧪 Testing & Quality Checks
-
-Run linting and type checks:
-
-```bash
-yarn lint
-yarn check-types
-```
-
-These commands run:
-
-- **Pre-push** via `husky`
-- **CI/CD** via GitHub Actions
-
----
-
-## 🎭 Playwright Testing
+### Playwright Tests
 
 Playwright runs **end-to-end tests** in guest mode, so no backend or Google keys are needed. They cover the homepage
 (sections, theme switch, playground, 404), the editor (slash menu, Markdown shortcuts, split/merge, block menu), the sidebar
@@ -153,7 +87,28 @@ npx playwright show-report
 
 To test the live site instead: `PLAYWRIGHT_BASE_URL=https://opal-labs.vercel.app npx playwright test`.
 
-📚 Learn more: [Playwright Documentation](https://playwright.dev/docs/intro)
+### Tech Stack
+
+- **Framework:** Next.js (Pages Router), React, Material UI, dnd-kit
+- **Language:** TypeScript
+- **Auth:** Google OAuth 2.0 via NextAuth, plus a browser-only guest mode
+- **Database:** PostgreSQL (Neon)
+- **Caching:** Redis (optional)
+- **Testing:** Playwright end-to-end tests, Storybook
+- **Backend Language:** Go
+- **Hosting:** Vercel (frontend), Render (backend)
+- **Methodology:** Agile
+- **AI Tooling:** Claude Code
+
+---
+
+## 📁 Project Structure
+
+| Folder | What's Inside |
+|---|---|
+| [`frontend/`](frontend) | The Next.js website, deployed on Vercel |
+| [`backend/`](backend/README.md) | The Go REST API, deployed on Render |
+| [`.github/workflows/`](.github/workflows) | Checks for the website and the API |
 
 ---
 
@@ -168,5 +123,4 @@ Contributions are welcome!
 
 ## 📄 License
 
-This project is licensed under the **MIT License**.
-See the [LICENSE](LICENSE) file for details.
+Opal Labs is released under the [MIT License](LICENSE).
